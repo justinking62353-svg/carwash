@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Wash Management - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background:url(carwashlogin.jpg)">
+    <div class="background-animation"></div>
+    <div class="background-animation delay1"></div>
+    <div class="background-animation delay2"></div>
+
+    <div class="login-container">
+        <div class="login-box">
+            <h2>🧼 Car Wash Login</h2>
+            <form id="loginForm">
+                <div class="input-group">
+                    <input type="text" id="username" required>
+                    <label for="username">Username</label>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="password" required>
+                    <label for="password">Password</label>
+                </div>
+                <button type="submit" class="login-button">
+                    LOGIN
+                    <span class="icon">➡️</span>
+                </button>
+                <p class="error-message" id="errorMessage"></p>
+                <p style="margin-top: 20px; font-size: 14px;"><a href="register.html" style="color: #04c4fa; text-decoration: none;">New User? Register here</a></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Wash Management - Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    <div class="background-animation delay1"></div>
+    <div class="background-animation delay2"></div>
+
+    <div class="login-container">
+        <div class="login-box">
+            <h2>✍️ Register New User</h2>
+            <form id="registerForm">
+                <div class="input-group">
+                    <input type="text" id="regUsername" required>
+                    <label for="regUsername">Choose Username</label>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="regPassword" required>
+                    <label for="regPassword">Choose Password</label>
+                </div>
+                <div class="password-strength">
+                    <div class="strength-bar" id="strengthBar"></div>
+                </div>
+                <div class="strength-text" id="strengthText"></div>
+                
+                <div class="input-group">
+                    <input type="password" id="confirmPassword" required>
+                    <label for="confirmPassword">Confirm Password</label>
+                </div>
+
+                <button type="submit" class="login-button">
+                    REGISTER
+                    <span class="icon">✅</span>
+                </button>
+                <p class="error-message" id="regMessage"></p>
+                <p style="margin-top: 20px; font-size: 14px;"><a href="index.html" style="color: #04c4fa; text-decoration: none;">Already have an account? Login</a></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="register.js"></script>
+</body>
+</html>

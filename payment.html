@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Car Wash - Dummy Payment</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #eef3f7;
+            padding: 40px;
+        }
+        .box {
+            width: 400px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+        input, select, button {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        button {
+            background: #2a8ef7;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #1869c4;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>💳 Payment</h2>
+
+    <form action="payment_process.php" method="POST">
+
+        <label>Full Name</label>
+        <input type="text" name="name" required>
+
+        <label>Card Number</label>
+        <input type="text" name="card" maxlength="16" required>
+
+        <label>Amount</label>
+        <input type="number" name="amount" required>
+
+        <label>Select Wash Type</label>
+        <select name="service">
+            <option value="Basic Wash">Basic Wash</option>
+            <option value="Premium Wash">Premium Wash</option>
+            <option value="Interior Cleaning">Interior Cleaning</option>
+            <option value="Full Service">Full Service</option>
+        </select>
+
+        <button type="submit">Pay Now</button>
+    </form>
+</div>
+
+</body>
+</html>
